@@ -1,1 +1,1 @@
-let bugFixMainVar:String = "This is a  main brach variable.";
+let bugfixVar:String = "This is a bugfix branch";
